@@ -1,6 +1,6 @@
 {
   "name": "@dev-nat/react-stepper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Headless React stepper component for multi-step forms and wizards",
   "keywords": [
     "react",
