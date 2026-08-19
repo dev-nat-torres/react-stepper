@@ -1,0 +1,65 @@
+{
+  "name": "@dev-nat/react-stepper",
+  "version": "1.0.0",
+  "description": "Headless React stepper component for multi-step forms and wizards",
+  "keywords": [
+    "react",
+    "stepper",
+    "wizard",
+    "multi-step",
+    "multistep",
+    "form",
+    "headless"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "require": {
+      "types": "./dist/index.d.cts",
+      "default": "./dist/index.cjs"
+    },
+    "import": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown --dts",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "format": "biome format --write",
+    "ci": "pnpm run lint:fix && tsc --noEmit && pnpm run build",
+    "prepublishOnly": "pnpm run ci"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-nat-torres/react-stepper"
+  },
+  "homepage": "https://github.com/dev-nat-torres/react-stepper",
+  "bugs": {
+    "url": "https://github.com/dev-nat-torres/react-stepper/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.9",
+    "@types/react": "^19.2.18",
+    "react": "^19.2.8",
+    "tsdown": "^0.22.14",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "react": ">=18 <20",
+    "@types/react": ">=18 <20"
+  },
+  "peerDependenciesMeta": {
+    "@types/react": {
+      "optional": true
+    }
+  }
+}
